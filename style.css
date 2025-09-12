@@ -35,7 +35,7 @@ main, header, section, footer {
     padding-bottom: 16px;
     border-bottom: 1px solid var(--cor-secundaria);
     border-radius: 6px;
-    background: #292828;
+    background: #500101;
 }
 
 table {
